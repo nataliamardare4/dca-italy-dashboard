@@ -2,26 +2,8 @@
   "metadata": {
     "source": "Google Trends (manual CSV export, Italy, ~5 years)",
     "note": "Relative search interest index (0-100 for timelines; regional share % normalized in regional exports). Not clinical prevalence.",
-    "sintomi_regions_missing_iso": [
-      "Apulia",
-      "Sardinia",
-      "Piedmont",
-      "Lombardy",
-      "Sicily",
-      "Tuscany",
-      "Trentino-Alto Adige/South Tyrol",
-      "Aosta"
-    ],
-    "peso_regions_missing_iso": [
-      "Lombardy",
-      "Piedmont",
-      "Aosta",
-      "Sardinia",
-      "Tuscany",
-      "Sicily",
-      "Apulia",
-      "Trentino-Alto Adige/South Tyrol"
-    ]
+    "sintomi_regions_missing_iso": [],
+    "peso_regions_missing_iso": []
   },
   "sintomi_timeline": [
     {
@@ -440,14 +422,14 @@
       "disturbi_alimentari": 34,
       "anoressia": 41,
       "bulimia": 25,
-      "iso_code": NaN
+      "iso_code": "IT-75"
     },
     {
       "region": "Sardinia",
       "disturbi_alimentari": 33,
       "anoressia": 40,
       "bulimia": 27,
-      "iso_code": NaN
+      "iso_code": "IT-88"
     },
     {
       "region": "Calabria",
@@ -461,28 +443,28 @@
       "disturbi_alimentari": 32,
       "anoressia": 46,
       "bulimia": 22,
-      "iso_code": NaN
+      "iso_code": "IT-21"
     },
     {
       "region": "Lombardy",
       "disturbi_alimentari": 32,
       "anoressia": 45,
       "bulimia": 23,
-      "iso_code": NaN
+      "iso_code": "IT-25"
     },
     {
       "region": "Sicily",
       "disturbi_alimentari": 32,
       "anoressia": 41,
       "bulimia": 27,
-      "iso_code": NaN
+      "iso_code": "IT-82"
     },
     {
       "region": "Tuscany",
       "disturbi_alimentari": 31,
       "anoressia": 48,
       "bulimia": 21,
-      "iso_code": NaN
+      "iso_code": "IT-52"
     },
     {
       "region": "Emilia-Romagna",
@@ -496,7 +478,7 @@
       "disturbi_alimentari": 31,
       "anoressia": 45,
       "bulimia": 24,
-      "iso_code": NaN
+      "iso_code": "IT-32"
     },
     {
       "region": "Molise",
@@ -517,7 +499,7 @@
       "disturbi_alimentari": 28,
       "anoressia": 47,
       "bulimia": 25,
-      "iso_code": NaN
+      "iso_code": "IT-23"
     }
   ],
   "peso_timeline": [
@@ -2163,28 +2145,28 @@
       "calcolo_calorie": 8,
       "calcolo_bmi": 24,
       "bmi": 68,
-      "iso_code": NaN
+      "iso_code": "IT-25"
     },
     {
       "region": "Piedmont",
       "calcolo_calorie": 8,
       "calcolo_bmi": 24,
       "bmi": 68,
-      "iso_code": NaN
+      "iso_code": "IT-21"
     },
     {
       "region": "Aosta",
       "calcolo_calorie": 8,
       "calcolo_bmi": 28,
       "bmi": 64,
-      "iso_code": NaN
+      "iso_code": "IT-23"
     },
     {
       "region": "Sardinia",
       "calcolo_calorie": 10,
       "calcolo_bmi": 23,
       "bmi": 67,
-      "iso_code": NaN
+      "iso_code": "IT-88"
     },
     {
       "region": "Calabria",
@@ -2198,14 +2180,14 @@
       "calcolo_calorie": 9,
       "calcolo_bmi": 25,
       "bmi": 66,
-      "iso_code": NaN
+      "iso_code": "IT-52"
     },
     {
       "region": "Sicily",
       "calcolo_calorie": 8,
       "calcolo_bmi": 24,
       "bmi": 68,
-      "iso_code": NaN
+      "iso_code": "IT-82"
     },
     {
       "region": "Emilia-Romagna",
@@ -2219,7 +2201,7 @@
       "calcolo_calorie": 9,
       "calcolo_bmi": 26,
       "bmi": 65,
-      "iso_code": NaN
+      "iso_code": "IT-75"
     },
     {
       "region": "Veneto",
@@ -2233,7 +2215,7 @@
       "calcolo_calorie": 5,
       "calcolo_bmi": 15,
       "bmi": 80,
-      "iso_code": NaN
+      "iso_code": "IT-32"
     }
   ]
 }
