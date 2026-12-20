@@ -74,7 +74,7 @@
         langBtn: "EN",
         kpi1: "Osservazioni temporali",
         kpi2: "Regioni mappate",
-        kpi3: "Regione con valore più alto",
+        kpi3: "Regione top",
         methTitle: "Metodologia e limiti",
         methText: "Google Trends restituisce un indice relativo (0–100 o quote normalizzate per regione), non prevalenza clinica né conteggi assoluti. Non sono disponibili dati pubblici sui prompt di chat AI private e Google Trends non filtra per età.",
         helpLabel: "Risorse di aiuto (Italia):",
@@ -90,7 +90,7 @@
         langBtn: "IT",
         kpi1: "Time observations",
         kpi2: "Mapped regions",
-        kpi3: "Highest-scoring region",
+        kpi3: "Top region",
         methTitle: "Methodology & limitations",
         methText: "Google Trends reports a relative index (0–100 or normalized regional shares), not clinical prevalence or absolute counts. Private AI chat prompt datasets are not publicly available, and Google Trends cannot filter by age.",
         helpLabel: "Help resources (Italy):",
@@ -126,7 +126,7 @@
       document.getElementById("btn-lang").textContent = t.langBtn;
       document.getElementById("kpi1-l").textContent = t.kpi1;
       document.getElementById("kpi2-l").textContent = t.kpi2;
-      document.getElementById("kpi3-l").textContent = t.kpi3;
+      document.getElementById("kpi3-l").textContent = `${t.kpi3} (${mainMetric})`;
       document.getElementById("meth-title").textContent = t.methTitle;
       document.getElementById("meth-text").textContent = t.methText;
       document.getElementById("help-label").textContent = t.helpLabel + " ";
@@ -162,9 +162,14 @@
         type: "bar",
         orientation: "h",
         x: sortedReg.map(r => r[mainMetric]),
-        y: sortedReg.map(r => `${r.region} (${r.iso_code || "n/a"})`),
+        y: sortedReg.map(r => {
+          const label = r.region === "Trentino-Alto Adige/South Tyrol"
+          ? "Trentino-A.A. / South Tyrol"
+          : r.region;
+        return `${label} (${r.iso_code || "n/a"})`;
+      }),
         marker: { color: "#38bdf8" }
-      }], { ...layoutBase, title: `${t.regTitle}: ${mainMetric}`, margin: { t: 44, r: 20, b: 48, l: 260 } }, { responsive: true });
+      }], { ...layoutBase, title: `${t.regTitle}: ${mainMetric}`, margin: { t: 44, r: 20, b: 48, l: 250 } }, { responsive: true });
 
       const top = sortedReg[sortedReg.length - 1];
       document.getElementById("kpi1-v").textContent = tl.length;
