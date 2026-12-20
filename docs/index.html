@@ -164,7 +164,7 @@
         x: sortedReg.map(r => r[mainMetric]),
         y: sortedReg.map(r => `${r.region} (${r.iso_code || "n/a"})`),
         marker: { color: "#38bdf8" }
-      }], { ...layoutBase, title: `${t.regTitle}: ${mainMetric}`, margin: { t: 44, r: 20, b: 48, l: 190 } }, { responsive: true });
+      }], { ...layoutBase, title: `${t.regTitle}: ${mainMetric}`, margin: { t: 44, r: 20, b: 48, l: 260 } }, { responsive: true });
 
       const top = sortedReg[sortedReg.length - 1];
       document.getElementById("kpi1-v").textContent = tl.length;
