@@ -1,1 +1,2221 @@
-
+{
+  "metadata": {
+    "source": "Google Trends (manual CSV export, Italy, ~5 years)",
+    "note": "Relative search interest index (0-100 for timelines; regional share % normalized in regional exports). Not clinical prevalence.",
+    "sintomi_regions_missing_iso": [],
+    "peso_regions_missing_iso": []
+  },
+  "sintomi_timeline": [
+    {
+      "date": "2022-01-01",
+      "disturbi_alimentari": 48,
+      "anoressia": 82,
+      "bulimia": 44
+    },
+    {
+      "date": "2022-02-01",
+      "disturbi_alimentari": 55,
+      "anoressia": 93,
+      "bulimia": 41
+    },
+    {
+      "date": "2022-03-01",
+      "disturbi_alimentari": 88,
+      "anoressia": 85,
+      "bulimia": 62
+    },
+    {
+      "date": "2022-04-01",
+      "disturbi_alimentari": 61,
+      "anoressia": 82,
+      "bulimia": 50
+    },
+    {
+      "date": "2022-05-01",
+      "disturbi_alimentari": 74,
+      "anoressia": 100,
+      "bulimia": 57
+    },
+    {
+      "date": "2022-06-01",
+      "disturbi_alimentari": 55,
+      "anoressia": 89,
+      "bulimia": 41
+    },
+    {
+      "date": "2022-07-01",
+      "disturbi_alimentari": 37,
+      "anoressia": 71,
+      "bulimia": 29
+    },
+    {
+      "date": "2022-08-01",
+      "disturbi_alimentari": 41,
+      "anoressia": 81,
+      "bulimia": 31
+    },
+    {
+      "date": "2022-09-01",
+      "disturbi_alimentari": 39,
+      "anoressia": 68,
+      "bulimia": 34
+    },
+    {
+      "date": "2022-10-01",
+      "disturbi_alimentari": 41,
+      "anoressia": 57,
+      "bulimia": 34
+    },
+    {
+      "date": "2022-11-01",
+      "disturbi_alimentari": 48,
+      "anoressia": 62,
+      "bulimia": 36
+    },
+    {
+      "date": "2022-12-01",
+      "disturbi_alimentari": 43,
+      "anoressia": 64,
+      "bulimia": 39
+    },
+    {
+      "date": "2023-01-01",
+      "disturbi_alimentari": 52,
+      "anoressia": 72,
+      "bulimia": 42
+    },
+    {
+      "date": "2023-02-01",
+      "disturbi_alimentari": 45,
+      "anoressia": 67,
+      "bulimia": 40
+    },
+    {
+      "date": "2023-03-01",
+      "disturbi_alimentari": 85,
+      "anoressia": 88,
+      "bulimia": 57
+    },
+    {
+      "date": "2023-04-01",
+      "disturbi_alimentari": 52,
+      "anoressia": 72,
+      "bulimia": 43
+    },
+    {
+      "date": "2023-05-01",
+      "disturbi_alimentari": 61,
+      "anoressia": 73,
+      "bulimia": 57
+    },
+    {
+      "date": "2023-06-01",
+      "disturbi_alimentari": 49,
+      "anoressia": 67,
+      "bulimia": 35
+    },
+    {
+      "date": "2023-07-01",
+      "disturbi_alimentari": 31,
+      "anoressia": 53,
+      "bulimia": 26
+    },
+    {
+      "date": "2023-08-01",
+      "disturbi_alimentari": 28,
+      "anoressia": 49,
+      "bulimia": 26
+    },
+    {
+      "date": "2023-09-01",
+      "disturbi_alimentari": 36,
+      "anoressia": 52,
+      "bulimia": 26
+    },
+    {
+      "date": "2023-10-01",
+      "disturbi_alimentari": 39,
+      "anoressia": 53,
+      "bulimia": 28
+    },
+    {
+      "date": "2023-11-01",
+      "disturbi_alimentari": 40,
+      "anoressia": 44,
+      "bulimia": 31
+    },
+    {
+      "date": "2023-12-01",
+      "disturbi_alimentari": 32,
+      "anoressia": 65,
+      "bulimia": 34
+    },
+    {
+      "date": "2024-01-01",
+      "disturbi_alimentari": 63,
+      "anoressia": 67,
+      "bulimia": 40
+    },
+    {
+      "date": "2024-02-01",
+      "disturbi_alimentari": 49,
+      "anoressia": 54,
+      "bulimia": 35
+    },
+    {
+      "date": "2024-03-01",
+      "disturbi_alimentari": 72,
+      "anoressia": 69,
+      "bulimia": 44
+    },
+    {
+      "date": "2024-04-01",
+      "disturbi_alimentari": 46,
+      "anoressia": 51,
+      "bulimia": 35
+    },
+    {
+      "date": "2024-05-01",
+      "disturbi_alimentari": 56,
+      "anoressia": 61,
+      "bulimia": 35
+    },
+    {
+      "date": "2024-06-01",
+      "disturbi_alimentari": 42,
+      "anoressia": 49,
+      "bulimia": 30
+    },
+    {
+      "date": "2024-07-01",
+      "disturbi_alimentari": 29,
+      "anoressia": 43,
+      "bulimia": 23
+    },
+    {
+      "date": "2024-08-01",
+      "disturbi_alimentari": 27,
+      "anoressia": 45,
+      "bulimia": 21
+    },
+    {
+      "date": "2024-09-01",
+      "disturbi_alimentari": 30,
+      "anoressia": 40,
+      "bulimia": 21
+    },
+    {
+      "date": "2024-10-01",
+      "disturbi_alimentari": 34,
+      "anoressia": 44,
+      "bulimia": 25
+    },
+    {
+      "date": "2024-11-01",
+      "disturbi_alimentari": 35,
+      "anoressia": 46,
+      "bulimia": 27
+    },
+    {
+      "date": "2024-12-01",
+      "disturbi_alimentari": 30,
+      "anoressia": 49,
+      "bulimia": 25
+    },
+    {
+      "date": "2025-01-01",
+      "disturbi_alimentari": 40,
+      "anoressia": 59,
+      "bulimia": 31
+    },
+    {
+      "date": "2025-02-01",
+      "disturbi_alimentari": 42,
+      "anoressia": 62,
+      "bulimia": 27
+    },
+    {
+      "date": "2025-03-01",
+      "disturbi_alimentari": 59,
+      "anoressia": 56,
+      "bulimia": 28
+    },
+    {
+      "date": "2025-04-01",
+      "disturbi_alimentari": 37,
+      "anoressia": 45,
+      "bulimia": 28
+    },
+    {
+      "date": "2025-05-01",
+      "disturbi_alimentari": 46,
+      "anoressia": 49,
+      "bulimia": 28
+    },
+    {
+      "date": "2025-06-01",
+      "disturbi_alimentari": 38,
+      "anoressia": 50,
+      "bulimia": 23
+    },
+    {
+      "date": "2025-07-01",
+      "disturbi_alimentari": 30,
+      "anoressia": 48,
+      "bulimia": 27
+    },
+    {
+      "date": "2025-08-01",
+      "disturbi_alimentari": 24,
+      "anoressia": 35,
+      "bulimia": 22
+    },
+    {
+      "date": "2025-09-01",
+      "disturbi_alimentari": 30,
+      "anoressia": 38,
+      "bulimia": 16
+    },
+    {
+      "date": "2025-10-01",
+      "disturbi_alimentari": 32,
+      "anoressia": 38,
+      "bulimia": 23
+    },
+    {
+      "date": "2025-11-01",
+      "disturbi_alimentari": 36,
+      "anoressia": 42,
+      "bulimia": 23
+    },
+    {
+      "date": "2025-12-01",
+      "disturbi_alimentari": 28,
+      "anoressia": 38,
+      "bulimia": 21
+    },
+    {
+      "date": "2026-01-01",
+      "disturbi_alimentari": 35,
+      "anoressia": 40,
+      "bulimia": 24
+    },
+    {
+      "date": "2026-02-01",
+      "disturbi_alimentari": 32,
+      "anoressia": 38,
+      "bulimia": 24
+    },
+    {
+      "date": "2026-03-01",
+      "disturbi_alimentari": 49,
+      "anoressia": 47,
+      "bulimia": 30
+    },
+    {
+      "date": "2026-04-01",
+      "disturbi_alimentari": 39,
+      "anoressia": 40,
+      "bulimia": 32
+    },
+    {
+      "date": "2026-05-01",
+      "disturbi_alimentari": 37,
+      "anoressia": 44,
+      "bulimia": 24
+    },
+    {
+      "date": "2026-06-01",
+      "disturbi_alimentari": 30,
+      "anoressia": 36,
+      "bulimia": 22
+    },
+    {
+      "date": "2026-07-01",
+      "disturbi_alimentari": 24,
+      "anoressia": 31,
+      "bulimia": 18
+    },
+    {
+      "date": "2026-08-01",
+      "disturbi_alimentari": 22,
+      "anoressia": 40,
+      "bulimia": 17
+    },
+    {
+      "date": "2026-09-01",
+      "disturbi_alimentari": 24,
+      "anoressia": 33,
+      "bulimia": 19
+    },
+    {
+      "date": "2026-10-01",
+      "disturbi_alimentari": 27,
+      "anoressia": 31,
+      "bulimia": 19
+    },
+    {
+      "date": "2026-11-01",
+      "disturbi_alimentari": 28,
+      "anoressia": 31,
+      "bulimia": 27
+    },
+    {
+      "date": "2026-12-01",
+      "disturbi_alimentari": 25,
+      "anoressia": 29,
+      "bulimia": 18
+    }
+  ],
+  "sintomi_regions": [
+    {
+      "region": "Umbria",
+      "disturbi_alimentari": 36,
+      "anoressia": 42,
+      "bulimia": 22,
+      "iso_code": "IT-55"
+    },
+    {
+      "region": "Veneto",
+      "disturbi_alimentari": 35,
+      "anoressia": 43,
+      "bulimia": 22,
+      "iso_code": "IT-34"
+    },
+    {
+      "region": "Liguria",
+      "disturbi_alimentari": 35,
+      "anoressia": 42,
+      "bulimia": 23,
+      "iso_code": "IT-42"
+    },
+    {
+      "region": "Abruzzo",
+      "disturbi_alimentari": 35,
+      "anoressia": 40,
+      "bulimia": 25,
+      "iso_code": "IT-65"
+    },
+    {
+      "region": "Basilicata",
+      "disturbi_alimentari": 35,
+      "anoressia": 40,
+      "bulimia": 25,
+      "iso_code": "IT-77"
+    },
+    {
+      "region": "Marche",
+      "disturbi_alimentari": 34,
+      "anoressia": 41,
+      "bulimia": 25,
+      "iso_code": "IT-57"
+    },
+    {
+      "region": "Lazio",
+      "disturbi_alimentari": 34,
+      "anoressia": 41,
+      "bulimia": 25,
+      "iso_code": "IT-62"
+    },
+    {
+      "region": "Apulia",
+      "disturbi_alimentari": 34,
+      "anoressia": 41,
+      "bulimia": 25,
+      "iso_code": "IT-75"
+    },
+    {
+      "region": "Sardinia",
+      "disturbi_alimentari": 33,
+      "anoressia": 40,
+      "bulimia": 27,
+      "iso_code": "IT-88"
+    },
+    {
+      "region": "Calabria",
+      "disturbi_alimentari": 33,
+      "anoressia": 38,
+      "bulimia": 29,
+      "iso_code": "IT-78"
+    },
+    {
+      "region": "Piedmont",
+      "disturbi_alimentari": 32,
+      "anoressia": 46,
+      "bulimia": 22,
+      "iso_code": "IT-21"
+    },
+    {
+      "region": "Lombardy",
+      "disturbi_alimentari": 32,
+      "anoressia": 45,
+      "bulimia": 23,
+      "iso_code": "IT-25"
+    },
+    {
+      "region": "Sicily",
+      "disturbi_alimentari": 32,
+      "anoressia": 41,
+      "bulimia": 27,
+      "iso_code": "IT-82"
+    },
+    {
+      "region": "Tuscany",
+      "disturbi_alimentari": 31,
+      "anoressia": 48,
+      "bulimia": 21,
+      "iso_code": "IT-52"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "disturbi_alimentari": 31,
+      "anoressia": 46,
+      "bulimia": 23,
+      "iso_code": "IT-45"
+    },
+    {
+      "region": "Trentino-Alto Adige/South Tyrol",
+      "disturbi_alimentari": 31,
+      "anoressia": 45,
+      "bulimia": 24,
+      "iso_code": "IT-32"
+    },
+    {
+      "region": "Molise",
+      "disturbi_alimentari": 31,
+      "anoressia": 42,
+      "bulimia": 27,
+      "iso_code": "IT-67"
+    },
+    {
+      "region": "Campania",
+      "disturbi_alimentari": 31,
+      "anoressia": 42,
+      "bulimia": 27,
+      "iso_code": "IT-72"
+    },
+    {
+      "region": "Aosta",
+      "disturbi_alimentari": 28,
+      "anoressia": 47,
+      "bulimia": 25,
+      "iso_code": "IT-23"
+    }
+  ],
+  "peso_timeline": [
+    {
+      "week": "2021-12-19",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 16,
+      "bmi": 42
+    },
+    {
+      "week": "2021-12-26",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 19,
+      "bmi": 47
+    },
+    {
+      "week": "2022-01-02",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 21,
+      "bmi": 49
+    },
+    {
+      "week": "2022-01-09",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 20,
+      "bmi": 48
+    },
+    {
+      "week": "2022-01-16",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 20,
+      "bmi": 46
+    },
+    {
+      "week": "2022-01-23",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 21,
+      "bmi": 47
+    },
+    {
+      "week": "2022-01-30",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 23,
+      "bmi": 48
+    },
+    {
+      "week": "2022-02-06",
+      "calcolo_calorie": 16,
+      "calcolo_bmi": 22,
+      "bmi": 54
+    },
+    {
+      "week": "2022-02-13",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 25,
+      "bmi": 57
+    },
+    {
+      "week": "2022-02-20",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 22,
+      "bmi": 51
+    },
+    {
+      "week": "2022-02-27",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 20,
+      "bmi": 49
+    },
+    {
+      "week": "2022-03-06",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 21,
+      "bmi": 55
+    },
+    {
+      "week": "2022-03-13",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 24,
+      "bmi": 53
+    },
+    {
+      "week": "2022-03-20",
+      "calcolo_calorie": 14,
+      "calcolo_bmi": 28,
+      "bmi": 59
+    },
+    {
+      "week": "2022-03-27",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 23,
+      "bmi": 54
+    },
+    {
+      "week": "2022-04-03",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 23,
+      "bmi": 53
+    },
+    {
+      "week": "2022-04-10",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 25,
+      "bmi": 56
+    },
+    {
+      "week": "2022-04-17",
+      "calcolo_calorie": 15,
+      "calcolo_bmi": 22,
+      "bmi": 55
+    },
+    {
+      "week": "2022-04-24",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 25,
+      "bmi": 54
+    },
+    {
+      "week": "2022-05-01",
+      "calcolo_calorie": 14,
+      "calcolo_bmi": 24,
+      "bmi": 55
+    },
+    {
+      "week": "2022-05-08",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 28,
+      "bmi": 61
+    },
+    {
+      "week": "2022-05-15",
+      "calcolo_calorie": 14,
+      "calcolo_bmi": 28,
+      "bmi": 62
+    },
+    {
+      "week": "2022-05-22",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 29,
+      "bmi": 64
+    },
+    {
+      "week": "2022-05-29",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 27,
+      "bmi": 61
+    },
+    {
+      "week": "2022-06-05",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 27,
+      "bmi": 62
+    },
+    {
+      "week": "2022-06-12",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 26,
+      "bmi": 64
+    },
+    {
+      "week": "2022-06-19",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 28,
+      "bmi": 64
+    },
+    {
+      "week": "2022-06-26",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 24,
+      "bmi": 51
+    },
+    {
+      "week": "2022-07-03",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 28,
+      "bmi": 63
+    },
+    {
+      "week": "2022-07-10",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 26,
+      "bmi": 62
+    },
+    {
+      "week": "2022-07-17",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 26,
+      "bmi": 67
+    },
+    {
+      "week": "2022-07-24",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 27,
+      "bmi": 63
+    },
+    {
+      "week": "2022-07-31",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 26,
+      "bmi": 66
+    },
+    {
+      "week": "2022-08-07",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 21,
+      "bmi": 49
+    },
+    {
+      "week": "2022-08-14",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 19,
+      "bmi": 48
+    },
+    {
+      "week": "2022-08-21",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 24,
+      "bmi": 52
+    },
+    {
+      "week": "2022-08-28",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 23,
+      "bmi": 50
+    },
+    {
+      "week": "2022-09-04",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 22,
+      "bmi": 53
+    },
+    {
+      "week": "2022-09-11",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 20,
+      "bmi": 47
+    },
+    {
+      "week": "2022-09-18",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 20,
+      "bmi": 46
+    },
+    {
+      "week": "2022-09-25",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 19,
+      "bmi": 45
+    },
+    {
+      "week": "2022-10-02",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 20,
+      "bmi": 47
+    },
+    {
+      "week": "2022-10-09",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 21,
+      "bmi": 45
+    },
+    {
+      "week": "2022-10-16",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 22,
+      "bmi": 49
+    },
+    {
+      "week": "2022-10-23",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 23,
+      "bmi": 51
+    },
+    {
+      "week": "2022-10-30",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 20,
+      "bmi": 46
+    },
+    {
+      "week": "2022-11-06",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 20,
+      "bmi": 47
+    },
+    {
+      "week": "2022-11-13",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 22,
+      "bmi": 49
+    },
+    {
+      "week": "2022-11-20",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 21,
+      "bmi": 45
+    },
+    {
+      "week": "2022-11-27",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 19,
+      "bmi": 45
+    },
+    {
+      "week": "2022-12-04",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 18,
+      "bmi": 42
+    },
+    {
+      "week": "2022-12-11",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 18,
+      "bmi": 43
+    },
+    {
+      "week": "2022-12-18",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 18,
+      "bmi": 41
+    },
+    {
+      "week": "2022-12-25",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 19,
+      "bmi": 43
+    },
+    {
+      "week": "2023-01-01",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 18,
+      "bmi": 41
+    },
+    {
+      "week": "2023-01-08",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 21,
+      "bmi": 54
+    },
+    {
+      "week": "2023-01-15",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 24,
+      "bmi": 92
+    },
+    {
+      "week": "2023-01-22",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 25,
+      "bmi": 69
+    },
+    {
+      "week": "2023-01-29",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 25,
+      "bmi": 68
+    },
+    {
+      "week": "2023-02-05",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 21,
+      "bmi": 53
+    },
+    {
+      "week": "2023-02-12",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 23,
+      "bmi": 51
+    },
+    {
+      "week": "2023-02-19",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 23,
+      "bmi": 53
+    },
+    {
+      "week": "2023-02-26",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 25,
+      "bmi": 57
+    },
+    {
+      "week": "2023-03-05",
+      "calcolo_calorie": 14,
+      "calcolo_bmi": 25,
+      "bmi": 58
+    },
+    {
+      "week": "2023-03-12",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 26,
+      "bmi": 60
+    },
+    {
+      "week": "2023-03-19",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 27,
+      "bmi": 60
+    },
+    {
+      "week": "2023-03-26",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 27,
+      "bmi": 63
+    },
+    {
+      "week": "2023-04-02",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 22,
+      "bmi": 51
+    },
+    {
+      "week": "2023-04-09",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 22,
+      "bmi": 54
+    },
+    {
+      "week": "2023-04-16",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 26,
+      "bmi": 59
+    },
+    {
+      "week": "2023-04-23",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 22,
+      "bmi": 51
+    },
+    {
+      "week": "2023-04-30",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 22,
+      "bmi": 53
+    },
+    {
+      "week": "2023-05-07",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 29,
+      "bmi": 68
+    },
+    {
+      "week": "2023-05-14",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 23,
+      "bmi": 57
+    },
+    {
+      "week": "2023-05-21",
+      "calcolo_calorie": 14,
+      "calcolo_bmi": 28,
+      "bmi": 78
+    },
+    {
+      "week": "2023-05-28",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 25,
+      "bmi": 69
+    },
+    {
+      "week": "2023-06-04",
+      "calcolo_calorie": 13,
+      "calcolo_bmi": 26,
+      "bmi": 60
+    },
+    {
+      "week": "2023-06-11",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 23,
+      "bmi": 61
+    },
+    {
+      "week": "2023-06-18",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 29,
+      "bmi": 64
+    },
+    {
+      "week": "2023-06-25",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 27,
+      "bmi": 67
+    },
+    {
+      "week": "2023-07-02",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 25,
+      "bmi": 61
+    },
+    {
+      "week": "2023-07-09",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 23,
+      "bmi": 60
+    },
+    {
+      "week": "2023-07-16",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 23,
+      "bmi": 68
+    },
+    {
+      "week": "2023-07-23",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 22,
+      "bmi": 58
+    },
+    {
+      "week": "2023-07-30",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 20,
+      "bmi": 51
+    },
+    {
+      "week": "2023-08-06",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 21,
+      "bmi": 57
+    },
+    {
+      "week": "2023-08-13",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 18,
+      "bmi": 55
+    },
+    {
+      "week": "2023-08-20",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 19,
+      "bmi": 53
+    },
+    {
+      "week": "2023-08-27",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 21,
+      "bmi": 57
+    },
+    {
+      "week": "2023-09-03",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 21,
+      "bmi": 59
+    },
+    {
+      "week": "2023-09-10",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 21,
+      "bmi": 52
+    },
+    {
+      "week": "2023-09-17",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 22,
+      "bmi": 58
+    },
+    {
+      "week": "2023-09-24",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 20,
+      "bmi": 57
+    },
+    {
+      "week": "2023-10-01",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 21,
+      "bmi": 50
+    },
+    {
+      "week": "2023-10-08",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 23,
+      "bmi": 56
+    },
+    {
+      "week": "2023-10-15",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 22,
+      "bmi": 51
+    },
+    {
+      "week": "2023-10-22",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 22,
+      "bmi": 57
+    },
+    {
+      "week": "2023-10-29",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 19,
+      "bmi": 50
+    },
+    {
+      "week": "2023-11-05",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 19,
+      "bmi": 46
+    },
+    {
+      "week": "2023-11-12",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 20,
+      "bmi": 51
+    },
+    {
+      "week": "2023-11-19",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 18,
+      "bmi": 47
+    },
+    {
+      "week": "2023-11-26",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 18,
+      "bmi": 45
+    },
+    {
+      "week": "2023-12-03",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 18,
+      "bmi": 43
+    },
+    {
+      "week": "2023-12-10",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 20,
+      "bmi": 48
+    },
+    {
+      "week": "2023-12-17",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 19,
+      "bmi": 45
+    },
+    {
+      "week": "2023-12-24",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 15,
+      "bmi": 40
+    },
+    {
+      "week": "2023-12-31",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 17,
+      "bmi": 43
+    },
+    {
+      "week": "2024-01-07",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 20,
+      "bmi": 56
+    },
+    {
+      "week": "2024-01-14",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 22,
+      "bmi": 56
+    },
+    {
+      "week": "2024-01-21",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 23,
+      "bmi": 54
+    },
+    {
+      "week": "2024-01-28",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 22,
+      "bmi": 54
+    },
+    {
+      "week": "2024-02-04",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 24,
+      "bmi": 57
+    },
+    {
+      "week": "2024-02-11",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 23,
+      "bmi": 55
+    },
+    {
+      "week": "2024-02-18",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 28,
+      "bmi": 67
+    },
+    {
+      "week": "2024-02-25",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 18,
+      "bmi": 49
+    },
+    {
+      "week": "2024-03-03",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 23,
+      "bmi": 63
+    },
+    {
+      "week": "2024-03-10",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 26,
+      "bmi": 64
+    },
+    {
+      "week": "2024-03-17",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 25,
+      "bmi": 87
+    },
+    {
+      "week": "2024-03-24",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 23,
+      "bmi": 69
+    },
+    {
+      "week": "2024-03-31",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 20,
+      "bmi": 62
+    },
+    {
+      "week": "2024-04-07",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 25,
+      "bmi": 67
+    },
+    {
+      "week": "2024-04-14",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 29,
+      "bmi": 100
+    },
+    {
+      "week": "2024-04-21",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 20,
+      "bmi": 54
+    },
+    {
+      "week": "2024-04-28",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 22,
+      "bmi": 52
+    },
+    {
+      "week": "2024-05-05",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 22,
+      "bmi": 57
+    },
+    {
+      "week": "2024-05-12",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 25,
+      "bmi": 62
+    },
+    {
+      "week": "2024-05-19",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 27,
+      "bmi": 68
+    },
+    {
+      "week": "2024-05-26",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 24,
+      "bmi": 71
+    },
+    {
+      "week": "2024-06-02",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 27,
+      "bmi": 75
+    },
+    {
+      "week": "2024-06-09",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 24,
+      "bmi": 64
+    },
+    {
+      "week": "2024-06-16",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 26,
+      "bmi": 74
+    },
+    {
+      "week": "2024-06-23",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 26,
+      "bmi": 70
+    },
+    {
+      "week": "2024-06-30",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 24,
+      "bmi": 65
+    },
+    {
+      "week": "2024-07-07",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 25,
+      "bmi": 70
+    },
+    {
+      "week": "2024-07-14",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 24,
+      "bmi": 69
+    },
+    {
+      "week": "2024-07-21",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 29,
+      "bmi": 78
+    },
+    {
+      "week": "2024-07-28",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 24,
+      "bmi": 64
+    },
+    {
+      "week": "2024-08-04",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 23,
+      "bmi": 58
+    },
+    {
+      "week": "2024-08-11",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 20,
+      "bmi": 56
+    },
+    {
+      "week": "2024-08-18",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 24,
+      "bmi": 57
+    },
+    {
+      "week": "2024-08-25",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 23,
+      "bmi": 60
+    },
+    {
+      "week": "2024-09-01",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 22,
+      "bmi": 57
+    },
+    {
+      "week": "2024-09-08",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 21,
+      "bmi": 55
+    },
+    {
+      "week": "2024-09-15",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 19,
+      "bmi": 51
+    },
+    {
+      "week": "2024-09-22",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 22,
+      "bmi": 53
+    },
+    {
+      "week": "2024-09-29",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 22,
+      "bmi": 56
+    },
+    {
+      "week": "2024-10-06",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 21,
+      "bmi": 56
+    },
+    {
+      "week": "2024-10-13",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 23,
+      "bmi": 60
+    },
+    {
+      "week": "2024-10-20",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 25,
+      "bmi": 61
+    },
+    {
+      "week": "2024-10-27",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 20,
+      "bmi": 50
+    },
+    {
+      "week": "2024-11-03",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 22,
+      "bmi": 55
+    },
+    {
+      "week": "2024-11-10",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 23,
+      "bmi": 56
+    },
+    {
+      "week": "2024-11-17",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 20,
+      "bmi": 55
+    },
+    {
+      "week": "2024-11-24",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 22,
+      "bmi": 53
+    },
+    {
+      "week": "2024-12-01",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 21,
+      "bmi": 53
+    },
+    {
+      "week": "2024-12-08",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 19,
+      "bmi": 50
+    },
+    {
+      "week": "2024-12-15",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 21,
+      "bmi": 53
+    },
+    {
+      "week": "2024-12-22",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 18,
+      "bmi": 43
+    },
+    {
+      "week": "2024-12-29",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 20,
+      "bmi": 51
+    },
+    {
+      "week": "2025-01-05",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 21,
+      "bmi": 55
+    },
+    {
+      "week": "2025-01-12",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 24,
+      "bmi": 57
+    },
+    {
+      "week": "2025-01-19",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 20,
+      "bmi": 61
+    },
+    {
+      "week": "2025-01-26",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 23,
+      "bmi": 61
+    },
+    {
+      "week": "2025-02-02",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 24,
+      "bmi": 63
+    },
+    {
+      "week": "2025-02-09",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 20,
+      "bmi": 54
+    },
+    {
+      "week": "2025-02-16",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 21,
+      "bmi": 58
+    },
+    {
+      "week": "2025-02-23",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 23,
+      "bmi": 60
+    },
+    {
+      "week": "2025-03-02",
+      "calcolo_calorie": 12,
+      "calcolo_bmi": 25,
+      "bmi": 67
+    },
+    {
+      "week": "2025-03-09",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 25,
+      "bmi": 62
+    },
+    {
+      "week": "2025-03-16",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 25,
+      "bmi": 62
+    },
+    {
+      "week": "2025-03-23",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 27,
+      "bmi": 64
+    },
+    {
+      "week": "2025-03-30",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 27,
+      "bmi": 61
+    },
+    {
+      "week": "2025-04-06",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 23,
+      "bmi": 63
+    },
+    {
+      "week": "2025-04-13",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 24,
+      "bmi": 63
+    },
+    {
+      "week": "2025-04-20",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 25,
+      "bmi": 59
+    },
+    {
+      "week": "2025-04-27",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 24,
+      "bmi": 64
+    },
+    {
+      "week": "2025-05-04",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 24,
+      "bmi": 64
+    },
+    {
+      "week": "2025-05-11",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 24,
+      "bmi": 64
+    },
+    {
+      "week": "2025-05-18",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 28,
+      "bmi": 61
+    },
+    {
+      "week": "2025-05-25",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 26,
+      "bmi": 64
+    },
+    {
+      "week": "2025-06-01",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 29,
+      "bmi": 67
+    },
+    {
+      "week": "2025-06-08",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 28,
+      "bmi": 76
+    },
+    {
+      "week": "2025-06-15",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 27,
+      "bmi": 68
+    },
+    {
+      "week": "2025-06-22",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 25,
+      "bmi": 69
+    },
+    {
+      "week": "2025-06-29",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 26,
+      "bmi": 66
+    },
+    {
+      "week": "2025-07-06",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 25,
+      "bmi": 67
+    },
+    {
+      "week": "2025-07-13",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 26,
+      "bmi": 69
+    },
+    {
+      "week": "2025-07-20",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 26,
+      "bmi": 70
+    },
+    {
+      "week": "2025-07-27",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 25,
+      "bmi": 63
+    },
+    {
+      "week": "2025-08-03",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 29,
+      "bmi": 73
+    },
+    {
+      "week": "2025-08-10",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 17,
+      "bmi": 54
+    },
+    {
+      "week": "2025-08-17",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 21,
+      "bmi": 56
+    },
+    {
+      "week": "2025-08-24",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 24,
+      "bmi": 57
+    },
+    {
+      "week": "2025-08-31",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 23,
+      "bmi": 60
+    },
+    {
+      "week": "2025-09-07",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 22,
+      "bmi": 62
+    },
+    {
+      "week": "2025-09-14",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 22,
+      "bmi": 63
+    },
+    {
+      "week": "2025-09-21",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 21,
+      "bmi": 56
+    },
+    {
+      "week": "2025-09-28",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 23,
+      "bmi": 56
+    },
+    {
+      "week": "2025-10-05",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 25,
+      "bmi": 63
+    },
+    {
+      "week": "2025-10-12",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 23,
+      "bmi": 63
+    },
+    {
+      "week": "2025-10-19",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 21,
+      "bmi": 55
+    },
+    {
+      "week": "2025-10-26",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 24,
+      "bmi": 65
+    },
+    {
+      "week": "2025-11-02",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 25,
+      "bmi": 78
+    },
+    {
+      "week": "2025-11-09",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 25,
+      "bmi": 67
+    },
+    {
+      "week": "2025-11-16",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 23,
+      "bmi": 67
+    },
+    {
+      "week": "2025-11-23",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 21,
+      "bmi": 61
+    },
+    {
+      "week": "2025-11-30",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 23,
+      "bmi": 73
+    },
+    {
+      "week": "2025-12-07",
+      "calcolo_calorie": 4,
+      "calcolo_bmi": 24,
+      "bmi": 68
+    },
+    {
+      "week": "2025-12-14",
+      "calcolo_calorie": 3,
+      "calcolo_bmi": 20,
+      "bmi": 61
+    },
+    {
+      "week": "2025-12-21",
+      "calcolo_calorie": 4,
+      "calcolo_bmi": 17,
+      "bmi": 57
+    },
+    {
+      "week": "2025-12-28",
+      "calcolo_calorie": 4,
+      "calcolo_bmi": 15,
+      "bmi": 50
+    },
+    {
+      "week": "2026-01-04",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 21,
+      "bmi": 59
+    },
+    {
+      "week": "2026-01-11",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 21,
+      "bmi": 63
+    },
+    {
+      "week": "2026-01-18",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 23,
+      "bmi": 69
+    },
+    {
+      "week": "2026-01-25",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 22,
+      "bmi": 68
+    },
+    {
+      "week": "2026-02-01",
+      "calcolo_calorie": 4,
+      "calcolo_bmi": 24,
+      "bmi": 76
+    },
+    {
+      "week": "2026-02-08",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 22,
+      "bmi": 75
+    },
+    {
+      "week": "2026-02-15",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 19,
+      "bmi": 78
+    },
+    {
+      "week": "2026-02-22",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 21,
+      "bmi": 77
+    },
+    {
+      "week": "2026-03-01",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 25,
+      "bmi": 74
+    },
+    {
+      "week": "2026-03-08",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 26,
+      "bmi": 76
+    },
+    {
+      "week": "2026-03-15",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 23,
+      "bmi": 72
+    },
+    {
+      "week": "2026-03-22",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 26,
+      "bmi": 79
+    },
+    {
+      "week": "2026-03-29",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 23,
+      "bmi": 75
+    },
+    {
+      "week": "2026-04-05",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 23,
+      "bmi": 73
+    },
+    {
+      "week": "2026-04-12",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 26,
+      "bmi": 82
+    },
+    {
+      "week": "2026-04-19",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 25,
+      "bmi": 80
+    },
+    {
+      "week": "2026-04-26",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 23,
+      "bmi": 76
+    },
+    {
+      "week": "2026-05-03",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 25,
+      "bmi": 76
+    },
+    {
+      "week": "2026-05-10",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 25,
+      "bmi": 73
+    },
+    {
+      "week": "2026-05-17",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 25,
+      "bmi": 76
+    },
+    {
+      "week": "2026-05-24",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 25,
+      "bmi": 82
+    },
+    {
+      "week": "2026-05-31",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 24,
+      "bmi": 77
+    },
+    {
+      "week": "2026-06-07",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 27,
+      "bmi": 82
+    },
+    {
+      "week": "2026-06-14",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 26,
+      "bmi": 78
+    },
+    {
+      "week": "2026-06-21",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 26,
+      "bmi": 78
+    },
+    {
+      "week": "2026-06-28",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 23,
+      "bmi": 75
+    },
+    {
+      "week": "2026-07-05",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 22,
+      "bmi": 75
+    },
+    {
+      "week": "2026-07-12",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 25,
+      "bmi": 83
+    },
+    {
+      "week": "2026-07-19",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 23,
+      "bmi": 73
+    },
+    {
+      "week": "2026-07-26",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 21,
+      "bmi": 74
+    },
+    {
+      "week": "2026-08-02",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 24,
+      "bmi": 69
+    },
+    {
+      "week": "2026-08-09",
+      "calcolo_calorie": 4,
+      "calcolo_bmi": 20,
+      "bmi": 59
+    },
+    {
+      "week": "2026-08-16",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 18,
+      "bmi": 59
+    },
+    {
+      "week": "2026-08-23",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 18,
+      "bmi": 61
+    },
+    {
+      "week": "2026-08-30",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 21,
+      "bmi": 74
+    },
+    {
+      "week": "2026-09-06",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 20,
+      "bmi": 64
+    },
+    {
+      "week": "2026-09-13",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 21,
+      "bmi": 72
+    },
+    {
+      "week": "2026-09-20",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 18,
+      "bmi": 68
+    },
+    {
+      "week": "2026-09-27",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 22,
+      "bmi": 61
+    },
+    {
+      "week": "2026-10-04",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 20,
+      "bmi": 57
+    },
+    {
+      "week": "2026-10-11",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 27,
+      "bmi": 78
+    },
+    {
+      "week": "2026-10-18",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 20,
+      "bmi": 56
+    },
+    {
+      "week": "2026-10-25",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 21,
+      "bmi": 56
+    },
+    {
+      "week": "2026-11-01",
+      "calcolo_calorie": 6,
+      "calcolo_bmi": 21,
+      "bmi": 62
+    },
+    {
+      "week": "2026-11-08",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 19,
+      "bmi": 64
+    },
+    {
+      "week": "2026-11-15",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 19,
+      "bmi": 59
+    },
+    {
+      "week": "2026-11-22",
+      "calcolo_calorie": 4,
+      "calcolo_bmi": 23,
+      "bmi": 58
+    },
+    {
+      "week": "2026-11-29",
+      "calcolo_calorie": 3,
+      "calcolo_bmi": 20,
+      "bmi": 54
+    },
+    {
+      "week": "2026-12-06",
+      "calcolo_calorie": 4,
+      "calcolo_bmi": 16,
+      "bmi": 50
+    },
+    {
+      "week": "2026-12-13",
+      "calcolo_calorie": 4,
+      "calcolo_bmi": 18,
+      "bmi": 57
+    },
+    {
+      "week": "2026-12-20",
+      "calcolo_calorie": 2,
+      "calcolo_bmi": 9,
+      "bmi": 35
+    }
+  ],
+  "peso_regions": [
+    {
+      "region": "Molise",
+      "calcolo_calorie": 15,
+      "calcolo_bmi": 25,
+      "bmi": 60,
+      "iso_code": "IT-67"
+    },
+    {
+      "region": "Lazio",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 22,
+      "bmi": 69,
+      "iso_code": "IT-62"
+    },
+    {
+      "region": "Abruzzo",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 25,
+      "bmi": 64,
+      "iso_code": "IT-65"
+    },
+    {
+      "region": "Basilicata",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 28,
+      "bmi": 61,
+      "iso_code": "IT-77"
+    },
+    {
+      "region": "Umbria",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 27,
+      "bmi": 62,
+      "iso_code": "IT-55"
+    },
+    {
+      "region": "Liguria",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 22,
+      "bmi": 67,
+      "iso_code": "IT-42"
+    },
+    {
+      "region": "Campania",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 23,
+      "bmi": 66,
+      "iso_code": "IT-72"
+    },
+    {
+      "region": "Friuli-Venezia Giulia",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 23,
+      "bmi": 69,
+      "iso_code": "IT-36"
+    },
+    {
+      "region": "Marche",
+      "calcolo_calorie": 11,
+      "calcolo_bmi": 23,
+      "bmi": 66,
+      "iso_code": "IT-57"
+    },
+    {
+      "region": "Lombardy",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 24,
+      "bmi": 68,
+      "iso_code": "IT-25"
+    },
+    {
+      "region": "Piedmont",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 24,
+      "bmi": 68,
+      "iso_code": "IT-21"
+    },
+    {
+      "region": "Aosta",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 28,
+      "bmi": 64,
+      "iso_code": "IT-23"
+    },
+    {
+      "region": "Sardinia",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 23,
+      "bmi": 67,
+      "iso_code": "IT-88"
+    },
+    {
+      "region": "Calabria",
+      "calcolo_calorie": 10,
+      "calcolo_bmi": 24,
+      "bmi": 66,
+      "iso_code": "IT-78"
+    },
+    {
+      "region": "Tuscany",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 25,
+      "bmi": 66,
+      "iso_code": "IT-52"
+    },
+    {
+      "region": "Sicily",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 24,
+      "bmi": 68,
+      "iso_code": "IT-82"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "calcolo_calorie": 7,
+      "calcolo_bmi": 26,
+      "bmi": 67,
+      "iso_code": "IT-45"
+    },
+    {
+      "region": "Apulia",
+      "calcolo_calorie": 9,
+      "calcolo_bmi": 26,
+      "bmi": 65,
+      "iso_code": "IT-75"
+    },
+    {
+      "region": "Veneto",
+      "calcolo_calorie": 8,
+      "calcolo_bmi": 22,
+      "bmi": 70,
+      "iso_code": "IT-34"
+    },
+    {
+      "region": "Trentino-Alto Adige/South Tyrol",
+      "calcolo_calorie": 5,
+      "calcolo_bmi": 15,
+      "bmi": 80,
+      "iso_code": "IT-32"
+    }
+  ]
+}
