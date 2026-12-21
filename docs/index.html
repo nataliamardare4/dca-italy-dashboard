@@ -93,7 +93,16 @@
         helpLabel: "Risorse di aiuto (Italia):",
         helpText: "Numero Verde SOS Disturbi Alimentari — <strong>800 180 969</strong> (gratuito, anonimo, 24/7).",
         timeTitle: "Andamento nel tempo",
-        regTitle: "Confronto regionale"
+        regTitle: "Confronto regionale",
+        storyTitle: "Analisi descrittiva: come leggere i dati",
+        storyHtml: `
+          <ul style="margin:0; padding-left:20px; display:grid; gap:8px;">
+            <li><strong>Trend nel tempo:</strong> nei <em>Sintomi</em> le ricerche toccano il picco tra il 2022 e l'inizio del 2023 (<code>anoressia</code> a 100 nell'estate 2022) e poi calano gradualmente fino al 2026. Nel <em>Peso</em>, <code>bmi</code> domina la scala con forti picchi stagionali (80–100).</li>
+            <li><strong>Confronto regionale:</strong> sui <em>Sintomi</em> la distribuzione è molto compatta (28–36, con Umbria a 36 e Aosta a 28). Sui termini più stretti come <code>calcolo_calorie</code> la scala ridotta amplifica le differenze percentuali (Molise a 15 vs Trentino-A.A. a 5).</li>
+            <li><strong>Conclusioni e cautela:</strong> un calo nelle ricerche Google <em>non</em> equivale a un calo clinico dei casi. Per evitare letture distorte, la dashboard separa i due domini, esclude farmaci (scelta etica) e query a basso volume, e offre un selettore esplicito della metrica.</li>
+            <li><strong>Sviluppi futuri:</strong> integrare dati ufficiali ISS/ISTAT (es. distribuzione dei centri di cura) e aggiungere una media mobile a 12 mesi per separare stagionalità e trend strutturale.</li>
+          </ul>
+        `
       },
       en: {
         title: "DCA Italy Data Monitor",
