@@ -1,75 +1,44 @@
-# Osservatorio Dati DCA Italia / DCA Italy Data Monitor
+# Osservatorio Dati DCA Italia · DCA Italy Data Monitor
 
-[🇮🇹 Italiano](#-italiano) | [🇬🇧 English](#-english)
+**Live Dashboard:** https://nataliamardare4.github.io/dca-italy-dashboard/  
+**License:** MIT (bilingual)
 
----
+> **Risorse di aiuto / Help resources (Italy):** Numero Verde SOS Disturbi Alimentari — **800 180 969** (gratuito, anonimo, 24/7).
 
-## 🇮🇹 Italiano
+## Italiano
 
-### Obiettivo del progetto
-Dashboard interattiva di **data journalism** e analisi dati dedicata all'andamento territoriale dei **Disturbi del Comportamento Alimentare (DCA)** in Italia. L'obiettivo è sensibilizzare attraverso dati verificabili, confrontando la rete di cura istituzionale con l'interesse di ricerca online a livello regionale.
+### Panoramica
+Dashboard bilingue (IT/EN) di data journalism ospitata su GitHub Pages per esplorare l'andamento temporale e territoriale dell'interesse di ricerca in Italia legato ai Disturbi del Comportamento Alimentare (DCA), a partire da esportazioni manuali di Google Trends.
 
-### Fonti ufficiali e verificate
-* **Dati clinici e territoriali:** Istituto Superiore di Sanità (ISS — Piattaforma Disturbi Alimentari), ISTAT, report ospedalieri e ministeriali.
-* **Tendenze di ricerca:** Google Trends (file CSV esportati manualmente e versionati in `data/raw/`, intervallo 5 anni, dettaglio regionale con codici ISO 3166-2).
+### Metriche e dataset
+- **Sintomi / Consapevolezza** (`sintomi_timeline`, `sintomi_regions`): `disturbi_alimentari`, `anoressia`, `bulimia` (frequenza mensile, 60 osservazioni, 19 regioni con codici ISO 3166-2).
+- **Peso / BMI / Calorie** (`peso_timeline`, `peso_regions`): `bmi` (predefinita per KPI e confronto regionale), `calcolo_bmi`, `calcolo_calorie` (frequenza settimanale, 262 osservazioni, 20 regioni con codici ISO 3166-2).
+- **Scelte editoriali e di qualità:** i termini farmacologici sono stati esclusi per responsabilità etica; le query a basso volume/sparse (es. `peso ideale ragazza`) sono state scartate dai grafici principali per evitare artefatti da soglia.
 
-### Metodologia e limiti dichiarati
-* **Indice relativo vs. dati clinici:** Google Trends misura un indice di interesse relativo (**0–100**) normalizzato rispetto al picco del periodo e dell'area selezionata, **non** il numero assoluto di persone che effettuano una ricerca.
-* **Assenza di dati su chat AI private:** le piattaforme di intelligenza artificiale non rilasciano dataset aperti sul volume di prompt privati per città o regione. Il progetto analizza esclusivamente macro-categorie di ricerca aggregate su Google.
-* **Etica e prevenzione:** la dashboard non include né mostra liste di tag estremi, contenuti *pro-ana* o chiavi di ricerca potenzialmente dannose.
+### Metodologia e limiti
+- Google Trends restituisce **indici relativi** (0–100 o quote normalizzate), non prevalenza clinica né incidenza epidemiologica.
+- Non sono disponibili dati pubblici sui prompt di chat AI private e Google Trends non consente filtri per età.
+- La pipeline in `notebooks/01_data_cleaning.ipynb` normalizza intestazioni, percentuali, nomi regionali inglesi e codici `IT-XX` in `data/processed/dashboard_data.json` e `docs/data.json`.
 
 ### Struttura del repository
-* `data/raw/` — CSV originali (Google Trends, ISS) così come esportati.
-* `data/processed/` — Dataset puliti e normalizzati (CSV/JSON) generati tramite Google Colab.
-* `notebooks/` — Notebook Python (pandas) eseguiti su Google Colab per pulizia e standardizzazione geografica.
-* `docs/` — Dashboard web interattiva (HTML5, CSS3, Plotly.js) pubblicata gratuitamente su GitHub Pages.
-* `LICENSE` — Licenza MIT (bilingue IT/EN).
-* `README.md` — Documentazione, fonti, limiti metodologici e risorse di aiuto.
-
-### Come riprodurre l'analisi
-1. Aprire il notebook presente in `notebooks/` direttamente con **Google Colab** (non richiede installazioni locali).
-2. Caricare o collegare i CSV presenti in `data/raw/`.
-3. Eseguire le celle per generare i dataset puliti in `data/processed/`.
-
-### Risorse di aiuto (Italia)
-Se tu o qualcuno che conosci ha bisogno di supporto:
-* **Numero Verde SOS Disturbi Alimentari:** **800 180 969** (attivo 24 ore su 24, gratuito e anonimo).
+- `data/raw/` — CSV grezzi esportati da Google Trends.
+- `data/processed/dashboard_data.json` — Dataset pulito e normalizzato.
+- `notebooks/01_data_cleaning.ipynb` — Notebook Google Colab per pulizia, mappatura ISO e export JSON.
+- `docs/index.html` & `docs/data.json` — Interfaccia interattiva Plotly.js con toggle IT/EN, dataset e metrica.
 
 ---
 
-## 🇬🇧 English
+## English
 
-### Project Goal
-Interactive **data journalism** and data analysis dashboard exploring regional trends of **Eating Disorders (DCA)** in Italy. The project aims to raise awareness using verifiable data, comparing official healthcare infrastructure with regional online search interest.
+### Overview
+Bilingual (IT/EN) data journalism dashboard on GitHub Pages exploring temporal and regional search interest in Italy related to eating disorders (ED), built on manual Google Trends exports.
 
-### Verified Data Sources
-* **Clinical & territorial data:** Italian National Institute of Health (ISS — Eating Disorders Platform), ISTAT, and official hospital/ministerial reports.
-* **Search trends:** Google Trends (manually exported CSV files versioned in `data/raw/`, 5-year range, regional breakdown via ISO 3166-2 codes).
+### Metrics & datasets
+- **Symptoms / Awareness** (`sintomi_timeline`, `sintomi_regions`): `disturbi_alimentari`, `anoressia`, `bulimia` (monthly, 60 observations, 19 regions mapped with ISO 3166-2 codes).
+- **Weight / BMI / Calories** (`peso_timeline`, `peso_regions`): `bmi` (default for KPIs and regional bars), `calcolo_bmi`, `calcolo_calorie` (weekly, 262 observations, 20 regions mapped with ISO 3166-2 codes).
+- **Editorial & quality guardrails:** medication queries were excluded on ethical grounds; low-volume/sparse queries (e.g., `peso ideale ragazza`) were kept out of primary views to avoid threshold artifacts.
 
-### Methodology & Disclosed Limitations
-* **Relative index vs. clinical data:** Google Trends reports a relative search interest index (**0–100**) normalized to the peak of the selected time period and region, **not** absolute counts of individuals.
-* **No private AI chat data:** AI platforms do not publish open datasets on private prompt volumes by city or region. This project only analyzes aggregated search macro-categories on Google.
-* **Ethics & prevention:** This dashboard never lists extreme tags, *pro-ana* content, or potentially harmful search terms.
-
-### Repository Structure
-* `data/raw/` — Original CSVs (Google Trends, ISS) as exported.
-* `data/processed/` — Cleaned and normalized datasets (CSV/JSON) generated via Google Colab.
-* `notebooks/` — Python (pandas) notebooks run on Google Colab for data cleaning and geographic standardization.
-* `docs/` — Interactive web dashboard (HTML5, CSS3, Plotly.js) deployed for free on GitHub Pages.
-* `LICENSE` — MIT License (bilingual IT/EN).
-* `README.md` — Documentation, sources, methodological limits, and help resources.
-
-### How to Reproduce
-1. Open the notebook inside `notebooks/` directly in **Google Colab** (no local installation required).
-2. Load or link the raw CSV files from `data/raw/`.
-3. Run all cells to generate the cleaned outputs in `data/processed/`.
-
-### Help Resources (Italy)
-If you or someone you know needs support:
-* **National Eating Disorders Helpline (SOS Disturbi Alimentari):** **800 180 969** (24/7, free and anonymous).
-
----
-
-## Licenza / License
-Distribuito sotto licenza **MIT**. Consulta il file [`LICENSE`](LICENSE) per i dettagli.  
-Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
+### Methodology & limitations
+- Google Trends provides **relative indices** (0–100 or normalized shares), not clinical prevalence or epidemiological counts.
+- Public datasets for private AI chat prompts do not exist, and Google Trends does not support age filtering.
+- `notebooks/01_data_cleaning.ipynb` standardizes headers, percentages, English regional labels, and `IT-XX` codes into `data/processed/dashboard_data.json` and `docs/data.json`.
