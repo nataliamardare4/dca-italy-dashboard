@@ -27,6 +27,17 @@
     .chart { width: 100%; height: 390px; }
     .help { border-left: 4px solid var(--accent); background: rgba(56, 189, 248, 0.08); padding: 14px 16px; border-radius: 8px; margin-top: 14px; }
     .muted { color: var(--muted); font-size: 0.9rem; }
+
+    /* Stili sezione ISS */
+    .iss-section { margin-bottom: 18px; border-color: rgba(56, 189, 248, 0.35); }
+    .iss-header { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+    .iss-header h2 { margin: 0; font-size: 1.15rem; }
+    .iss-badge { font-size: 0.8rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.35); }
+    .iss-note { color: var(--muted); font-size: 0.9rem; margin: 0 0 14px; }
+    .iss-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 12px; }
+    .iss-kpis .kpi { background: rgba(15, 23, 42, 0.55); border: 1px solid var(--border); border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 4px; }
+    .iss-kpis strong { font-size: 1.35rem; color: var(--text); }
+    .iss-macros p { margin: 4px 0; font-size: 0.9rem; color: var(--muted); }
   </style>
 </head>
 <body>
@@ -55,40 +66,40 @@
     </section>
 
     <section id="iss-snapshot" class="card iss-section" aria-live="polite">
-  <div class="iss-header">
-    <h2 data-i18n="iss_title">Quadro istituzionale ISS (febbraio 2026)</h2>
-    <span class="iss-badge" data-i18n="iss_badge">Snapshot nazionale • No IT-XX</span>
-  </div>
+      <div class="iss-header">
+        <h2 data-i18n="iss_title">Quadro istituzionale ISS (febbraio 2026)</h2>
+        <span class="iss-badge" data-i18n="iss_badge">Snapshot nazionale • No IT-XX</span>
+      </div>
 
-  <p class="iss-note" data-i18n="iss_note">
-    Offerta censita dall'ISS (non incrociabile con l'indice di ricerca 0–100 né con i codici regionali IT-XX).
-  </p>
+      <p class="iss-note" data-i18n="iss_note">
+        Offerta censita dall'ISS (non incrociabile con l'indice di ricerca 0–100 né con i codici regionali IT-XX).
+      </p>
 
-  <div class="iss-kpis">
-    <div class="kpi">
-      <span class="kpi-label" data-i18n="iss_total">Strutture totali</span>
-      <strong id="iss-total-structures">—</strong>
-    </div>
-    <div class="kpi">
-      <span class="kpi-label" data-i18n="iss_centers">Centri di cura (SSN / Priv. acc.)</span>
-      <strong id="iss-centers-split">—</strong>
-    </div>
-    <div class="kpi">
-      <span class="kpi-label" data-i18n="iss_professionals">Professionisti dichiarati</span>
-      <strong id="iss-professionals">—</strong>
-    </div>
-    <div class="kpi">
-      <span class="kpi-label" data-i18n="iss_beds">Con posti letto dedicati</span>
-      <strong id="iss-beds-pct">—</strong>
-    </div>
-  </div>
+      <div class="iss-kpis">
+        <div class="kpi">
+          <span class="kpi-label" data-i18n="iss_total">Strutture totali</span>
+          <strong id="iss-total-structures">—</strong>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label" data-i18n="iss_centers">Centri di cura (SSN / Priv. acc.)</span>
+          <strong id="iss-centers-split">—</strong>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label" data-i18n="iss_professionals">Professionisti dichiarati</span>
+          <strong id="iss-professionals">—</strong>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label" data-i18n="iss_beds">Con posti letto dedicati</span>
+          <strong id="iss-beds-pct">—</strong>
+        </div>
+      </div>
 
-  <div class="iss-macros">
-    <p id="iss-macro-centers"></p>
-    <p id="iss-macro-assocs"></p>
-  </div>
-</section>
-    
+      <div class="iss-macros">
+        <p id="iss-macro-centers"></p>
+        <p id="iss-macro-assocs"></p>
+      </div>
+    </section>
+
     <section class="grid">
       <div class="card"><div id="chart-time" class="chart"></div></div>
       <div class="card"><div id="chart-reg" class="chart"></div></div>
@@ -96,10 +107,6 @@
 
     <section class="card">
       <h2 id="meth-title" style="margin-top:0;font-size:1.15rem;">Metodologia e limiti</h2>
-      <section class="card" style="margin-top: 16px;">
-      <h2 id="story-title" style="margin-top:0;font-size:1.15rem;">Analisi descrittiva: come leggere i dati</h2>
-      <div id="story-body" class="muted"></div>
-    </section>
       <p id="meth-text" class="muted">
         Google Trends restituisce un indice relativo (0–100 o quote normalizzate per regione), non prevalenza clinica né conteggi assoluti.
         Non sono disponibili dati pubblici sui prompt di chat AI private e Google Trends non filtra per età.
@@ -108,6 +115,11 @@
         <strong id="help-label">Risorse di aiuto (Italia):</strong>
         <span id="help-text">Numero Verde SOS Disturbi Alimentari — <strong>800 180 969</strong> (gratuito, anonimo, 24/7).</span>
       </div>
+    </section>
+
+    <section class="card" style="margin-top: 16px;">
+      <h2 id="story-title" style="margin-top:0;font-size:1.15rem;">Analisi descrittiva: come leggere i dati</h2>
+      <div id="story-body" class="muted"></div>
     </section>
   </div>
 
@@ -129,7 +141,7 @@
         helpText: "Numero Verde SOS Disturbi Alimentari — <strong>800 180 969</strong> (gratuito, anonimo, 24/7).",
         timeTitle: "Andamento nel tempo",
         regTitle: "Confronto regionale",
-        storyTitle: "Analisi descrittiva: ",
+        storyTitle: "Analisi descrittiva: come leggere i dati",
         storyHtml: `
           <ul style="margin:0; padding-left:20px; display:grid; gap:8px;">
             <li><strong>Trend nel tempo:</strong> nei <em>Sintomi</em> le ricerche toccano il picco tra il 2022 e l'inizio del 2023 (<code>anoressia</code> a 100 nell'estate 2022) e poi calano gradualmente fino al 2026. Nel <em>Peso</em>, <code>bmi</code> domina la scala con forti picchi stagionali (80–100).</li>
@@ -155,7 +167,7 @@
         helpText: "National Eating Disorders Helpline — <strong>800 180 969</strong> (free, anonymous, 24/7).",
         timeTitle: "Trend over time",
         regTitle: "Regional comparison",
-        storyTitle: "Descriptive analysis: ",
+        storyTitle: "Descriptive analysis: how to read the data",
         storyHtml: `
           <ul style="margin:0; padding-left:20px; display:grid; gap:8px;">
             <li><strong>Trends over time:</strong> in <em>Symptoms</em>, search interest peaks between 2022 and early 2023 (<code>anoressia</code> at 100 in summer 2022) and then gradually declines through 2026. In <em>Weight</em>, <code>bmi</code> dominates the scale with strong seasonal spikes (80–100).</li>
@@ -164,6 +176,31 @@
             <li><strong>Next steps:</strong> pair these trends with official ISS/ISTAT data (e.g., regional treatment centers) and add a 12-month moving average to separate seasonality from long-term trends.</li>
           </ul>
         `
+      }
+    };
+
+    const ISS_I18N = {
+      it: {
+        iss_title: "Quadro istituzionale ISS (febbraio 2026)",
+        iss_badge: "Snapshot nazionale • No IT-XX",
+        iss_note: "Offerta censita dall'ISS: scala distinta da Google Trends (0–100) e priva di tabella regionale IT-XX.",
+        iss_total: "Strutture totali",
+        iss_centers: "Centri di cura (SSN / Priv. acc.)",
+        iss_professionals: "Professionisti dichiarati",
+        iss_beds: "Con posti letto dedicati",
+        macroCenters: (m) => `Macro-aree centri di cura: Nord ${m.north}, Centro ${m.center}, Sud e Isole ${m.south_and_islands}.`,
+        macroAssocs: (m) => `Macro-aree associazioni: Nord ${m.north}, Centro ${m.center}, Sud ${m.south}.`
+      },
+      en: {
+        iss_title: "ISS Institutional Snapshot (February 2026)",
+        iss_badge: "National snapshot • No IT-XX",
+        iss_note: "Mapped ISS service capacity: separate scale from Google Trends (0–100) with no IT-XX regional table.",
+        iss_total: "Total structures",
+        iss_centers: "Treatment centers (SSN / Priv. acc.)",
+        iss_professionals: "Declared professionals",
+        iss_beds: "With dedicated ED beds",
+        macroCenters: (m) => `Treatment center macro-areas: North ${m.north}, Center ${m.center}, South & Islands ${m.south_and_islands}.`,
+        macroAssocs: (m) => `Associations macro-areas: North ${m.north}, Center ${m.center}, South ${m.south}.`
       }
     };
 
@@ -180,116 +217,26 @@
     };
     let lang = "it";
 
-    function getMetricsForDataset(ds) {
-      if (!DATA) return [];
-      const tl = ds === "sintomi" ? DATA.sintomi_timeline : DATA.peso_timeline;
-      const dateKey = ds === "sintomi" ? "date" : "week";
-      return Object.keys((tl && tl[0]) || {}).filter(k => k !== dateKey);
-    }
+    function renderIssSnapshot(data, currentLang = "it") {
+      const iss = data && data.istituzionali_iss_feb_2026;
+      const section = document.getElementById("iss-snapshot");
+      if (!iss || !section) return;
 
-    function syncMetricSelect(metrics) {
-      const sel = document.getElementById("metric-select");
-      const preferred = selectedMetric[currentDataset];
-      const active = metrics.includes(preferred)
-        ? preferred
-        : (metrics.includes(DEFAULT_METRIC[currentDataset]) ? DEFAULT_METRIC[currentDataset] : (metrics[0] || ""));
-      selectedMetric[currentDataset] = active;
+      const t = ISS_I18N[currentLang] || ISS_I18N.it;
+      const centers = iss.treatment_centers;
+      const assocs = iss.associations;
 
-      sel.innerHTML = metrics.map(m => `<option value="${m}" ${m === active ? "selected" : ""}>${m}</option>`).join("");
-    }
-
-    function toggleLang() {
-      lang = lang === "it" ? "en" : "it";
-      render();
-    }
-
-    function setDataset(ds) {
-      currentDataset = ds;
-      document.getElementById("btn-sintomi").classList.toggle("active", ds === "sintomi");
-      document.getElementById("btn-peso").classList.toggle("active", ds === "peso");
-      render();
-    }
-
-    function setMetric(metric) {
-      selectedMetric[currentDataset] = metric;
-      render();
-    }
-
-    function render() {
-      if (!DATA) return;
-      const t = I18N[lang];
-
-      const tl = currentDataset === "sintomi" ? DATA.sintomi_timeline : DATA.peso_timeline;
-      const reg = currentDataset === "sintomi" ? DATA.sintomi_regions : DATA.peso_regions;
-      const dateKey = currentDataset === "sintomi" ? "date" : "week";
-      const metrics = getMetricsForDataset(currentDataset);
-      syncMetricSelect(metrics);
-      const mainMetric = selectedMetric[currentDataset] || "";
-
-      document.getElementById("title").textContent = t.title;
-      document.getElementById("subtitle").textContent = t.subtitle;
-      document.getElementById("btn-sintomi").textContent = t.sintomi;
-      document.getElementById("btn-peso").textContent = t.peso;
-      document.getElementById("metric-label").textContent = t.metricLabel;
-      document.getElementById("btn-lang").textContent = t.langBtn;
-      document.getElementById("kpi1-l").textContent = t.kpi1;
-      document.getElementById("kpi2-l").textContent = t.kpi2;
-      document.getElementById("kpi3-l").textContent = mainMetric ? `${t.kpi3} (${mainMetric})` : t.kpi3;
-      document.getElementById("meth-title").textContent = t.methTitle;
-      document.getElementById("meth-text").textContent = t.methText;
-      document.getElementById("help-label").textContent = t.helpLabel + " ";
-      document.getElementById("help-text").innerHTML = t.helpText;
-      document.getElementById("story-title").textContent = t.storyTitle;
-      document.getElementById("story-body").innerHTML = t.storyHtml;
-
-      const traces = metrics.map(m => ({
-        x: tl.map(r => r[dateKey]),
-        y: tl.map(r => r[m]),
-        mode: "lines",
-        name: m
-      }));
-
-      const layoutBase = {
-        paper_bgcolor: "rgba(0,0,0,0)",
-        plot_bgcolor: "rgba(0,0,0,0)",
-        font: { color: "#f8fafc" },
-        margin: { t: 44, r: 20, b: 48, l: 48 }
-      };
-
-      Plotly.newPlot("chart-time", traces, { ...layoutBase, title: t.timeTitle }, { responsive: true });
-
-      const sortedReg = [...(reg || [])]
-        .filter(r => typeof r[mainMetric] === "number" && !Number.isNaN(r[mainMetric]))
-        .sort((a, b) => a[mainMetric] - b[mainMetric]);
-
-      Plotly.newPlot("chart-reg", [{
-        type: "bar",
-        orientation: "h",
-        x: sortedReg.map(r => r[mainMetric]),
-        y: sortedReg.map(r => {
-          const label = r.region === "Trentino-Alto Adige/South Tyrol"
-            ? "Trentino-A.A. / South Tyrol"
-            : r.region;
-          return `${label} (${r.iso_code || "n/a"})`;
-        }),
-        marker: { color: "#38bdf8" }
-      }], { ...layoutBase, title: `${t.regTitle}: ${mainMetric}`, margin: { t: 44, r: 20, b: 48, l: 250 } }, { responsive: true });
-
-      const top = sortedReg[sortedReg.length - 1];
-      document.getElementById("kpi1-v").textContent = tl.length;
-      document.getElementById("kpi2-v").textContent = sortedReg.length;
-      document.getElementById("kpi3-v").textContent = top ? `${top.region} (${top[mainMetric]})` : "—";
-    }
-
-    fetch("./data.json")
-      .then(r => {
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        return r.json();
-      })
-      .then(json => { DATA = json; render(); })
-      .catch(() => {
-        document.getElementById("subtitle").textContent = "Impossibile caricare docs/data.json. Verifica che il file esista nel branch main.";
+      section.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (t[key]) el.textContent = t[key];
       });
-  </script>
-</body>
-</html>
+
+      document.getElementById("iss-total-structures").textContent = iss.total_structures;
+      document.getElementById("iss-centers-split").textContent =
+        `${centers.total} (${centers.ssn} / ${centers.private_accredited})`;
+      document.getElementById("iss-professionals").textContent =
+        centers.professionals_declared.toLocaleString(currentLang === "it" ? "it-IT" : "en-US");
+      document.getElementById("iss-beds-pct").textContent = `${centers.with_dedicated_beds_pct}%`;
+
+      document.getElementById("iss-macro-centers").textContent = t.macroCenters(centers.macro_areas);
+      document.getElementById("iss-macro-assocs").textContent = t.macroAssocs(assocs.
