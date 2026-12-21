@@ -2216,6 +2216,37 @@
       "calcolo_bmi": 15,
       "bmi": 80,
       "iso_code": "IT-32"
+    },
+    "istituzionali_iss_feb_2026": {
+    "source_title": "Mappa dei Servizi territoriali dedicati ai DNA: le associazioni e i servizi di cura",
+    "institution": "Istituto Superiore di Sanità (ISS) - Centro Nazionale Dipendenze e Doping",
+    "update": "2026-02",
+    "source_files": [
+      "data/sources/iss_2026_02/centri_dna_it_aggiornamento_febbraio_2026.pdf",
+      "data/sources/iss_2026_02/capture_dna_map_it_2026.png"
+    ],
+    "regional_it_xx_available": false,
+    "total_structures": 232,
+    "treatment_centers": {
+      "total": 176,
+      "ssn": 141,
+      "private_accredited": 35,
+      "professionals_declared": 2091,
+      "with_dedicated_beds_pct": 41,
+      "macro_areas": {
+        "north": 85,
+        "center": 36,
+        "south_and_islands": 55
+      }
+    },
+    "associations": {
+      "total": 56,
+      "macro_areas": {
+        "north": 36,
+        "center": 11,
+        "south": 9
+      }
     }
+  }
   ]
 }
