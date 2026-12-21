@@ -204,6 +204,8 @@
       document.getElementById("meth-text").textContent = t.methText;
       document.getElementById("help-label").textContent = t.helpLabel + " ";
       document.getElementById("help-text").innerHTML = t.helpText;
+      document.getElementById("story-title").textContent = t.storyTitle;
+      document.getElementById("story-body").innerHTML = t.storyHtml;
 
       const traces = metrics.map(m => ({
         x: tl.map(r => r[dateKey]),
