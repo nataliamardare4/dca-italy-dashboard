@@ -2216,8 +2216,9 @@
       "calcolo_bmi": 15,
       "bmi": 80,
       "iso_code": "IT-32"
-    },
-    "istituzionali_iss_feb_2026": {
+    }
+  ],
+  "istituzionali_iss_feb_2026": {
     "source_title": "Mappa dei Servizi territoriali dedicati ai DNA: le associazioni e i servizi di cura",
     "institution": "Istituto Superiore di Sanità (ISS) - Centro Nazionale Dipendenze e Doping",
     "update": "2026-02",
@@ -2248,5 +2249,4 @@
       }
     }
   }
-  ]
 }
