@@ -239,4 +239,122 @@
       document.getElementById("iss-beds-pct").textContent = `${centers.with_dedicated_beds_pct}%`;
 
       document.getElementById("iss-macro-centers").textContent = t.macroCenters(centers.macro_areas);
-      document.getElementById("iss-macro-assocs").textContent = t.macroAssocs(assocs.
+      document.getElementById("iss-macro-assocs").textContent = t.macroAssocs(assocs.macro_areas);
+    }
+
+    function getMetricsForDataset(ds) {
+      if (!DATA) return [];
+      const tl = ds === "sintomi" ? DATA.sintomi_timeline : DATA.peso_timeline;
+      const dateKey = ds === "sintomi" ? "date" : "week";
+      return Object.keys((tl && tl[0]) || {}).filter(k => k !== dateKey);
+    }
+
+    function syncMetricSelect(metrics) {
+      const sel = document.getElementById("metric-select");
+      const preferred = selectedMetric[currentDataset];
+      const active = metrics.includes(preferred)
+        ? preferred
+        : (metrics.includes(DEFAULT_METRIC[currentDataset]) ? DEFAULT_METRIC[currentDataset] : (metrics[0] || ""));
+      selectedMetric[currentDataset] = active;
+
+      sel.innerHTML = metrics.map(m => `<option value="${m}" ${m === active ? "selected" : ""}>${m}</option>`).join("");
+    }
+
+    function toggleLang() {
+      lang = lang === "it" ? "en" : "it";
+      render();
+    }
+
+    function setDataset(ds) {
+      currentDataset = ds;
+      document.getElementById("btn-sintomi").classList.toggle("active", ds === "sintomi");
+      document.getElementById("btn-peso").classList.toggle("active", ds === "peso");
+      render();
+    }
+
+    function setMetric(metric) {
+      selectedMetric[currentDataset] = metric;
+      render();
+    }
+
+    function render() {
+      if (!DATA) return;
+      const t = I18N[lang];
+
+      const tl = currentDataset === "sintomi" ? DATA.sintomi_timeline : DATA.peso_timeline;
+      const reg = currentDataset === "sintomi" ? DATA.sintomi_regions : DATA.peso_regions;
+      const dateKey = currentDataset === "sintomi" ? "date" : "week";
+      const metrics = getMetricsForDataset(currentDataset);
+      syncMetricSelect(metrics);
+      const mainMetric = selectedMetric[currentDataset] || "";
+
+      document.getElementById("title").textContent = t.title;
+      document.getElementById("subtitle").textContent = t.subtitle;
+      document.getElementById("btn-sintomi").textContent = t.sintomi;
+      document.getElementById("btn-peso").textContent = t.peso;
+      document.getElementById("metric-label").textContent = t.metricLabel;
+      document.getElementById("btn-lang").textContent = t.langBtn;
+      document.getElementById("kpi1-l").textContent = t.kpi1;
+      document.getElementById("kpi2-l").textContent = t.kpi2;
+      document.getElementById("kpi3-l").textContent = mainMetric ? `${t.kpi3} (${mainMetric})` : t.kpi3;
+      document.getElementById("meth-title").textContent = t.methTitle;
+      document.getElementById("meth-text").textContent = t.methText;
+      document.getElementById("help-label").textContent = t.helpLabel + " ";
+      document.getElementById("help-text").innerHTML = t.helpText;
+      document.getElementById("story-title").textContent = t.storyTitle;
+      document.getElementById("story-body").innerHTML = t.storyHtml;
+
+      renderIssSnapshot(DATA, lang);
+
+      const traces = metrics.map(m => ({
+        x: tl.map(r => r[dateKey]),
+        y: tl.map(r => r[m]),
+        mode: "lines",
+        name: m
+      }));
+
+      const layoutBase = {
+        paper_bgcolor: "rgba(0,0,0,0)",
+        plot_bgcolor: "rgba(0,0,0,0)",
+        font: { color: "#f8fafc" },
+        margin: { t: 44, r: 20, b: 48, l: 48 }
+      };
+
+      Plotly.newPlot("chart-time", traces, { ...layoutBase, title: t.timeTitle }, { responsive: true });
+
+      const sortedReg = [...(reg || [])]
+        .filter(r => typeof r[mainMetric] === "number" && !Number.isNaN(r[mainMetric]))
+        .sort((a, b) => a[mainMetric] - b[mainMetric]);
+
+      Plotly.newPlot("chart-reg", [{
+        type: "bar",
+        orientation: "h",
+        x: sortedReg.map(r => r[mainMetric]),
+        y: sortedReg.map(r => {
+          const label = r.region === "Trentino-Alto Adige/South Tyrol"
+            ? "Trentino-A.A. / South Tyrol"
+            : r.region;
+          return `${label} (${r.iso_code || "n/a"})`;
+        }),
+        marker: { color: "#38bdf8" }
+      }], { ...layoutBase, title: `${t.regTitle}: ${mainMetric}`, margin: { t: 44, r: 20, b: 48, l: 250 } }, { responsive: true });
+
+      const top = sortedReg[sortedReg.length - 1];
+      document.getElementById("kpi1-v").textContent = tl.length;
+      document.getElementById("kpi2-v").textContent = sortedReg.length;
+      document.getElementById("kpi3-v").textContent = top ? `${top.region} (${top[mainMetric]})` : "—";
+    }
+
+    fetch("./data.json")
+      .then(r => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+      })
+      .then(json => { DATA = json; render(); })
+      .catch(err => {
+        document.getElementById("subtitle").textContent =
+          `Errore caricamento data.json (${err.message}). Verifica che il file esista nel branch main.`;
+      });
+  </script>
+</body>
+</html>
